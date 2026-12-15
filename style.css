@@ -1,0 +1,83 @@
+:root {
+  --jigarrang: #5a3825;
+  --krem: #f6ecd9;
+  --sariq: #e8871e;
+  --och-krem: #fffaf0;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--krem);
+  color: var(--jigarrang);
+  line-height: 1.5;
+}
+header {
+  background: var(--jigarrang);
+  color: var(--krem);
+  text-align: center;
+  padding: 40px 20px;
+}
+header h1 { margin: 0; font-size: 3rem; color: var(--sariq); }
+main { max-width: 960px; margin: 0 auto; padding: 20px; }
+h2 { border-bottom: 3px solid var(--sariq); padding-bottom: 6px; margin-top: 40px; }
+
+/* Kartalar */
+.cards { display: flex; justify-content: space-between; gap: 16px; }
+.card {
+  flex: 1;
+  background: var(--och-krem);
+  border: 1px solid #d9c4a0;
+  border-radius: 10px;
+  padding: 14px;
+  text-align: center;
+}
+.card img { width: 100%; height: 150px; object-fit: cover; border-radius: 8px; }
+.card h3 { margin: 10px 0 4px; }
+.card p { margin: 0 0 8px; font-size: 0.95rem; }
+.narx { color: var(--sariq); font-weight: bold; font-size: 1.1rem; }
+
+/* Jadval */
+table { width: 100%; border-collapse: collapse; background: var(--och-krem); }
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #e3d2b3; }
+th { background: var(--jigarrang); color: var(--krem); }
+tbody tr:nth-child(even) { background: #f1e2c6; }
+td:last-child { color: var(--sariq); font-weight: bold; white-space: nowrap; }
+
+/* Forma */
+form {
+  max-width: 480px;
+  background: var(--och-krem);
+  border: 1px solid #d9c4a0;
+  border-radius: 10px;
+  padding: 20px;
+}
+label { display: block; margin: 12px 0 4px; font-weight: bold; }
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+  border: 1px solid #c9ae83;
+  border-radius: 6px;
+  background: #fff;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--sariq); }
+button {
+  margin-top: 18px;
+  padding: 12px 24px;
+  background: var(--jigarrang);
+  color: var(--krem);
+  border: none;
+  border-radius: 6px;
+  font: inherit;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button:hover { background: var(--sariq); }
+
+footer { text-align: center; padding: 24px; }
+
+@media (max-width: 600px) {
+  .cards { flex-direction: column; }
+  header h1 { font-size: 2.2rem; }
+}
